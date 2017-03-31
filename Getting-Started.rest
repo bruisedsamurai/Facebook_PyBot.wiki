@@ -1,0 +1,29 @@
+Welcome to the Facebook_PyBot wiki!
+
+=====
+Getting Started
+=====
+First of all you have to create an App and a page on Facebook platform.For which Facebook provides a good guide.
+https://developers.facebook.com/docs/messenger-platform/guides/setup
+
+Before you validate your webhook; you have to setup one. This wrapper already uses cherrpy on the top of Flask so you can
+use it or if you're not good with cherrpy. You can deploy flask on server of your choice, guide for a few of them are given in the link below
+http://flask.pocoo.org/docs/0.12/deploying/
+
+For starting with cherrpy(included one).
+
+create a new script and write :
+::
+    import os
+    import Facebook
+
+then create a new Verify Token; It can be alphanumeric. And store it in a variable named.
+::
+    Token="user generated token"
+Now, you should use the function in example script **echo** and pass it in below function
+Now, add another lines to the script
+::
+    PORT = int(os.environ.get('PORT', '5000'))
+    Facebook.startServer(main_func,Verify_Token=Token,port=PORT)
+
+After the verification is done, You can create your script to run bots.
