@@ -22,15 +22,15 @@ message.Message_Received.text
 
 similarly for attachments(images,video,stickers)
 
-   message.Message_Received.attachments.type
+   message.message_received.attachments.type
 
-   message.Message_Received.attachments.url
+   message.message_received.attachments.url
 
 and for location
 
-    message.Message_Received.attachments.coordinates_lat
+    message.message_received.attachments.coordinates_lat
 
-    message.Message_Received.attachments.coordinates_long
+    message.message_received.attachments.coordinates_long
 
 *Objects will be none if no data is received for corresponding field*
 
